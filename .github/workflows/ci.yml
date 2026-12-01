@@ -40,7 +40,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: ghidra-sm83_Ghidra_${{ matrix.ghidra_version }}
-          path: build/distributions/*_ghidra-sm83.zip
+          path: build/distributions/*_SM83.zip
           if-no-files-found: 'error'
   release:
     # ghidra-rare-* tags are released by ghidra-rare-release.yml.
